@@ -10,7 +10,7 @@ class LoanAccountDetailsApplicationTests {
 	void contextLoads() {
 	}
 
-    // for main method
+    // for main method for Test
     @Test
     void mainRun(){
         LoanAccountDetailsApplication.main(new String[]{});

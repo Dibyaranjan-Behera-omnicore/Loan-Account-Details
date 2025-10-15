@@ -1,0 +1,145 @@
+
+
+
+<!DOCTYPE html>
+<html id="htmlId">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+  <title>Coverage Report > AccountDetail</title>
+  <style type="text/css">
+    @import "../../css/coverage.css";
+    @import "../../css/idea.min.css";
+  </style>
+  <script type="text/javascript" src="../../js/highlight.min.js"></script>
+  <script type="text/javascript" src="../../js/highlightjs-line-numbers.min.js"></script>
+</head>
+
+<body>
+<div class="content">
+<div class="breadCrumbs">
+Current scope:     <a href="../../index.html">all classes</a>
+    <span class="separator">|</span>
+    <a href="../index.html">com.omni.Loan_Account_Details.entity</a>
+</div>
+
+<h1>Coverage Summary for Class: AccountDetail (com.omni.Loan_Account_Details.entity)</h1>
+
+<table class="coverageStats">
+
+<tr>
+  <th class="name">Class</th>
+</tr>
+  <tr>
+    <td class="name">AccountDetail$HibernateInstantiator</td>
+  </tr>
+  <tr>
+    <td class="name">AccountDetail$HibernateProxy</td>
+  </tr>
+<tr>
+  <td class="name"><strong>Total</strong></td>
+</tr>
+</table>
+
+<br/>
+<br/>
+
+
+<pre>
+<code class="sourceCode" id="sourceCode">&nbsp;package com.omni.Loan_Account_Details.entity;
+&nbsp;
+&nbsp;import jakarta.persistence.*;
+&nbsp;import lombok.*;
+&nbsp;import java.math.BigDecimal;
+&nbsp;import java.time.LocalDate;
+&nbsp;
+&nbsp;@Entity
+&nbsp;@Table(name = &quot;account_detail&quot;)
+&nbsp;@Data
+&nbsp;@NoArgsConstructor
+&nbsp;@AllArgsConstructor
+&nbsp;@Builder
+&nbsp;public class AccountDetail {
+&nbsp;
+&nbsp;    @Id
+&nbsp;    @GeneratedValue(strategy = GenerationType.IDENTITY)
+&nbsp;    private Long id;
+&nbsp;
+&nbsp;    @Column(name = &quot;reference_num&quot;, nullable = false, length = 24)
+&nbsp;    private String referenceNum;
+&nbsp;
+&nbsp;    @Column(name = &quot;account_number&quot;, nullable = false, unique = true, length = 35)
+&nbsp;    private String acctNumber;
+&nbsp;
+&nbsp;    @Column(name = &quot;acct_type&quot;, length = 10)
+&nbsp;    private String acctType;
+&nbsp;
+&nbsp;    @Column(name = &quot;acct_sub_type&quot;, length = 10)
+&nbsp;    private String acctSubType;
+&nbsp;
+&nbsp;    @Column(name = &quot;tenor&quot;, length = 50)
+&nbsp;    private String tenor;
+&nbsp;
+&nbsp;    @Column(name = &quot;relationship_user_name&quot;, length = 50)
+&nbsp;    private String relationshipUserName;
+&nbsp;
+&nbsp;    @Column(name = &quot;class_code&quot;, length = 10)
+&nbsp;    private String classCode;
+&nbsp;
+&nbsp;    @Column(name = &quot;class_desc&quot;, length = 100)
+&nbsp;    private String classDesc;
+&nbsp;
+&nbsp;    @Column(name = &quot;loan_amount&quot;)
+&nbsp;    private BigDecimal loanAmount;
+&nbsp;
+&nbsp;    @Column(name = &quot;installment_amount&quot;)
+&nbsp;    private BigDecimal installmentAmount;
+&nbsp;
+&nbsp;    @Column(name = &quot;installment_no&quot;)
+&nbsp;    private Integer installmentNo;
+&nbsp;
+&nbsp;    @Column(name = &quot;installments_paid&quot;)
+&nbsp;    private Integer installmentsPaid;
+&nbsp;
+&nbsp;    @Column(name = &quot;installments_remain&quot;)
+&nbsp;    private Integer installmentsRemain;
+&nbsp;
+&nbsp;    @Column(name = &quot;loan_start_date&quot;)
+&nbsp;    private LocalDate loanStartDate;
+&nbsp;
+&nbsp;    @Column(name = &quot;disbursement_account&quot;, length = 35)
+&nbsp;    private String disbursementAccount;
+&nbsp;
+&nbsp;    @Column(name = &quot;delinquent_amount&quot;)
+&nbsp;    private BigDecimal delinquentAmount;
+&nbsp;
+&nbsp;    // ✅ Must always be present, exactly 17 characters
+&nbsp;    @Column(name = &quot;request_time&quot;, nullable = false, length = 17)
+&nbsp;    private String requestTime;
+&nbsp;}
+</code>
+</pre>
+</div>
+
+<script type="text/javascript">
+(function() {
+    var msie = false, msie9 = false;
+    /*@cc_on
+      msie = true;
+      @if (@_jscript_version >= 9)
+        msie9 = true;
+      @end
+    @*/
+
+    if (!msie || msie && msie9) {
+      hljs.highlightAll()
+      hljs.initLineNumbersOnLoad();
+    }
+})();
+</script>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2025-10-12 10:57</div>
+</div>
+</body>
+</html>
